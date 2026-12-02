@@ -9,6 +9,7 @@
 - [분야별](https://sunlee82.github.io/ftc-watch/topics.html)
 
 ## 사건
+- [SK에너지·HD현대오일뱅크 석유제품 가격담합 사건](https://sunlee82.github.io/ftc-watch/cases/2026-refinery-price-cartel.html): 공정위 사무처가 SK에너지와 HD현대오일뱅크의 휘발유·경유·등유 가격담합 혐의에 대해 심사보고서를 송부하고 심의 절차를 개시함(공정위 2026년 10월 7일 보도참고). 관련 매출액이 44조원대로 보도됨. 10월 1
 - [15개 국고채전문딜러 국고채 입찰담합·정보교환 사건](https://sunlee82.github.io/ftc-watch/cases/2026-treasury-pd-bid-cartel.html): 공정위가 2020년 1월~2023년 6월 국고채 입찰에서 투찰금리·물량을 합의하거나 정보를 교환한 15개 국고채전문딜러(증권 10·은행 5)에 시정명령과 과징금 총 1조 6,265억 7,500만 원을 부과하고 7개사
 - [애플 아이폰16 애플 인텔리전스 기만광고 사건](https://sunlee82.github.io/ftc-watch/cases/2026-apple-intelligence-advertising.html): 공정위 사무처가 애플 인코퍼레이티드와 애플코리아에 대한 표시광고법 위반 혐의 심사보고서를 2026년 11월 24일 위원회에 제출하고 피심인들에게 송부함(공정위 2026년 11월 26일 보도자료). 심사관은 아이폰16
 - [쿠팡 쿠팡이츠 무료배달·와우멤버십 끼워팔기 사건](https://sunlee82.github.io/ftc-watch/cases/2026-coupang-eats-wow-tying.html): 쿠팡이츠 무료배달을 와우 멤버십에 묶어 판 끼워팔기 혐의 사건이 공정위 위원회 심의 단계에 들어갔고 결론이 임박했다고 2026년 10월 28일 보도됨.
@@ -38,7 +39,6 @@
 - [치킨 프랜차이즈 3사 가격담합 의혹 현장조사](https://sunlee82.github.io/ftc-watch/cases/2026-chicken-franchise-cartel.html): 공정위가 2026년 10월 6일 bhc·BBQ·교촌치킨 등 치킨 프랜차이즈 3사의 가격담합 의혹과 관련해 현장조사에 착수했다고 보도됨.
 - [온라인여행사(OTA) 4사 다크패턴 조사](https://sunlee82.github.io/ftc-watch/cases/2026-ota-darkpattern.html): 공정위가 놀유니버스·여기어때·아고다·부킹닷컴 등 OTA 4개사의 다크패턴 의혹에 대해 조사에 착수했다고 2026년 10월 12일 보도됨(트립닷컴은 제외).
 - [오뚜기·대상·CJ제일제당 가공식품 담합 의혹 현장조사](https://sunlee82.github.io/ftc-watch/cases/2026-processed-food-cartel.html): 공정위가 2026년 10월 14일 오뚜기·대상·CJ제일제당의 가공식품 가격담합 의혹과 관련해 현장조사를 실시했다고 보도됨. 업무보고(2026.10)의 식재료 등 민생 분야 담합 집중 점검 과제에 해당.
-- [SK에너지·HD현대오일뱅크 석유제품 가격담합 사건](https://sunlee82.github.io/ftc-watch/cases/2026-refinery-price-cartel.html): 공정위 사무처가 SK에너지와 HD현대오일뱅크의 휘발유·경유·등유 가격담합 혐의에 대해 심사보고서를 송부하고 심의 절차를 개시함(공정위 2026년 10월 7일 보도참고). 관련 매출액이 44조원대로 보도됨. 10월 1
 - [용인·울산·영천 교복대리점 10곳 입찰담합 사건](https://sunlee82.github.io/ftc-watch/cases/2026-school-uniform-bid-cartel.html): 공정위가 용인·울산·영천 지역 19개 중·고교 교복 입찰 51건에서 낙찰자·투찰가를 사전 합의한 교복대리점 10곳에 과징금 총 1억 200만원과 시정명령을 부과함(2026년 10월 13일 보도자료). 영천 2곳은 2
 
 ## 데이터
