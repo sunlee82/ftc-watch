@@ -846,5 +846,21 @@
   "created": "2026-12-03",
   "updated": "2026-12-03",
   "body": "공정위가 12월 2일 서울고법 행정7부에 소 취하 동의서를 제출했다고 보도됨. 12월 3일 증인신문·17일 변론종결 예정이던 본안이 종료되고, 내년 1월 31일까지였던 집행정지도 소멸한다고 보도됨."
+ },
+ {
+  "id": "2026-12-03-2026-naver-dunamu-merger-1",
+  "case": "2026-naver-dunamu-merger",
+  "date": "2026-12-03",
+  "stage": "hearing",
+  "grade": "press",
+  "headline": "두나무 김형년 부회장 사의, 규제·심사 지연 들어 네이버와 결합 완주 어렵다 밝혀",
+  "new_facts": "두나무 김형년 부회장이 사의를 표명하며 규제·심사 지연을 들어 네이버와의 결합을 완주하기 어렵다고 밝혔다고 보도됨. 공정위 심의 일정·결합 철회 여부는 보도에서 확인되지 않음.",
+  "source_url": "https://www.chosun.com/economy/tech_it/2026/12/03/LI3ODTROURCG7KVILCJWKZSZRQ/",
+  "source_file": null,
+  "alert": false,
+  "visibility": "private",
+  "created": "2026-12-04",
+  "updated": "2026-12-04",
+  "body": "두나무 김형년 부회장이 사의를 표명하며 규제·심사 지연을 들어 네이버와의 결합을 완주하기 어렵다고 밝혔다고 보도됨. 공정위 심의 일정·결합 철회 여부는 보도에서 확인되지 않음."
  }
 ]
