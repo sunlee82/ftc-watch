@@ -862,5 +862,21 @@
   "created": "2026-12-04",
   "updated": "2026-12-04",
   "body": "두나무 김형년 부회장이 사의를 표명하며 규제·심사 지연을 들어 네이버와의 결합을 완주하기 어렵다고 밝혔다고 보도됨. 공정위 심의 일정·결합 철회 여부는 보도에서 확인되지 않음."
+ },
+ {
+  "id": "2026-12-09-2026-retirement-pension-return-cartel-1",
+  "case": "2026-retirement-pension-return-cartel",
+  "date": "2026-12-09",
+  "stage": "probe",
+  "grade": "press",
+  "headline": "공정위, 퇴직연금 수익률 담합 혐의 6개 증권사 현장조사 (보도)",
+  "new_facts": "공정위가 퇴직연금 수익률 담합 혐의로 6개 증권사(한국투자·미래에셋·NH투자·삼성·KB·신한투자)를 현장조사했다고 보도됨",
+  "source_url": "https://n.news.naver.com/mnews/article/366/0001210493",
+  "source_file": null,
+  "alert": true,
+  "visibility": "private",
+  "created": "2026-12-09",
+  "updated": "2026-12-09",
+  "body": "공정위가 퇴직연금 수익률 담합 혐의로 6개 증권사(한국투자·미래에셋·NH투자·삼성·KB·신한투자)를 현장조사했다고 보도됨"
  }
 ]

@@ -3,12 +3,13 @@
 > 공정거래위원회 사건·정책 추적. 공정위 공개 자료와 언론 보도를 사건 단위로 구조화. 각 사건 페이지 첫 문단이 핵심 사실 요약이며 출처 등급(공정위 공식/법원/정부·국회/언론 보도)을 구분해 표시.
 
 ## 핵심 페이지
-- [사건 목록](https://sunlee82.github.io/ftc-watch/): 31건
+- [사건 목록](https://sunlee82.github.io/ftc-watch/): 32건
 - [말한 것 vs 한 것](https://sunlee82.github.io/ftc-watch/agenda.html): 업무계획 과제 18건의 집행 현황
 - [기업집단별](https://sunlee82.github.io/ftc-watch/groups.html)
 - [분야별](https://sunlee82.github.io/ftc-watch/topics.html)
 
 ## 사건
+- [6개 증권사 퇴직연금 수익률 담합 혐의 사건](https://sunlee82.github.io/ftc-watch/cases/2026-retirement-pension-return-cartel.html): 공정위가 퇴직연금 수익률 담합 혐의로 한국투자증권·미래에셋증권·NH투자증권·삼성증권·KB증권·신한투자증권 등 6개 증권사를 현장조사했다고 보도됨.
 - [네이버-두나무 기업결합 심사](https://sunlee82.github.io/ftc-watch/cases/2026-naver-dunamu-merger.html): 네이버와 두나무(업비트 운영사)의 기업결합에 대해 공정위가 심사 중이며, 고난도 심사로 연내 심의를 목표로 속도를 내고 있다고 2026년 9월 보도됨. 업무보고(2026.10)에서 디지털 기업결합 심층 심사 대상으로
 - [한화 공정위 현장조사 자료제출명령 취소소송](https://sunlee82.github.io/ftc-watch/cases/2026-hanwha-data-order-suit.html): 2026년 7월 한화 상표권 사용료 부당지원 현장조사 중 공정위가 실무자 휴대전화의 외부 회계사와의 문자를 확인한 뒤 USB 제출을 명령. 한화와 직원이 8월 자료제출명령 취소소송·집행정지 신청, 서울고법 행정7부가
 - [SK에너지·HD현대오일뱅크 석유제품 가격담합 사건](https://sunlee82.github.io/ftc-watch/cases/2026-refinery-price-cartel.html): 공정위 사무처가 SK에너지와 HD현대오일뱅크의 휘발유·경유·등유 가격담합 혐의에 대해 심사보고서를 송부하고 심의 절차를 개시함(공정위 2026년 10월 7일 보도참고). 관련 매출액이 44조원대로 보도됨. 10월 1
