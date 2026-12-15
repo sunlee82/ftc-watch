@@ -878,5 +878,37 @@
   "created": "2026-12-09",
   "updated": "2026-12-09",
   "body": "공정위가 퇴직연금 수익률 담합 혐의로 6개 증권사(한국투자·미래에셋·NH투자·삼성·KB·신한투자)를 현장조사했다고 보도됨"
+ },
+ {
+  "id": "2026-12-14-2026-redevelopment-bid-rebate-cartel-1",
+  "case": "2026-redevelopment-bid-rebate-cartel",
+  "date": "2026-12-14",
+  "stage": "probe",
+  "grade": "press",
+  "headline": "공정위, 대형 건설사 9곳 재건축·재개발 입찰담합·리베이트 의혹 현장조사",
+  "new_facts": "공정위 중점조사기획단이 2026년 12월 14일 대형 건설사 9곳 본사에 대해 재건축·재개발 입찰 담합 및 리베이트 제공 의혹 현장조사를 실시했다고 보도됨.",
+  "source_url": "https://www.sentv.co.kr/article/view/sentv202612140255",
+  "source_file": null,
+  "alert": true,
+  "visibility": "private",
+  "created": "2026-12-15",
+  "updated": "2026-12-15",
+  "body": "공정위 중점조사기획단이 2026년 12월 14일 대형 건설사 9곳 본사에 대해 재건축·재개발 입찰 담합 및 리베이트 제공 의혹 현장조사를 실시했다고 보도됨."
+ },
+ {
+  "id": "2026-12-15-2026-baemin-coupang-mfn-abuse-1",
+  "case": "2026-baemin-coupang-mfn-abuse",
+  "date": "2026-12-15",
+  "stage": "decision",
+  "grade": "press",
+  "headline": "배민·쿠팡이츠 과징금 의결서 미송부, 방어권 제약 논란",
+  "new_facts": "10월 29일 의결·11월 9일 발표 이후 46일이 지나도록 최종 의결서가 양사에 송부되지 않았다고 보도됨. 사건절차규칙상 원칙 40일(추가 자료 제출 명령 시 75일)이며, 공정위는 작성 마무리 단계이나 송부 시점은 미정이라고 밝혔다고 보도됨. 양사는 의결서 수령 후 행정소송 여부를 결정할 방침이라고 보도됨.",
+  "source_url": "https://www.dailian.co.kr/news/view/1727004/?sc=Naver",
+  "source_file": null,
+  "alert": false,
+  "visibility": "private",
+  "created": "2026-12-15",
+  "updated": "2026-12-15",
+  "body": "10월 29일 의결·11월 9일 발표 이후 46일이 지나도록 최종 의결서가 양사에 송부되지 않았다고 보도됨. 사건절차규칙상 원칙 40일(추가 자료 제출 명령 시 75일)이며, 공정위는 작성 마무리 단계이나 송부 시점은 미정이라고 밝혔다고 보도됨. 양사는 의결서 수령 후 행정소송 여부를 결정할 방침이라고 보도됨."
  }
 ]
