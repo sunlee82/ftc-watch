@@ -204,6 +204,39 @@
   "body": "# BYC 내의 발열·항균 성능 거짓·과장광고 사건\n\n## 해설\n\n## 메모"
  },
  {
+  "id": "2026-ceragem-tech-misappropriation-subcontract",
+  "title": "세라젬 하도급 기술자료 유용 사건",
+  "topics": [
+   "subcontract/tech"
+  ],
+  "visibility": "public",
+  "sources": [],
+  "tags": [],
+  "orgs": [
+   "ceragem"
+  ],
+  "groups": [],
+  "stage": "decision",
+  "office": "본부",
+  "unit": null,
+  "statutes": [
+   "하도급법"
+  ],
+  "case_no": null,
+  "decision_no": null,
+  "fine_krw": null,
+  "sanctions": [],
+  "agenda": [
+   "2026-10-tech-theft-monitor"
+  ],
+  "related": [],
+  "summary": "공정위는 2026년 7월 세라젬에 하도급법 위반으로 시정명령과 과징금 4억 3,200만원을 부과함. 중소벤처기업부는 2026년 12월 15일 제36차 의무고발요청 심의위원회에서 협력사 기술자료를 중국 계열사에 유출했다는 이유로 공정위에 세라젬 고발을 요청하기로 결정했다고 밝힘. 세라젬은 금형 도면을 외부 경쟁업체에 제공한 사실이 없다고 밝혔다고 보도됨.",
+  "next_expected": null,
+  "created": "2026-12-16",
+  "updated": "2026-12-16",
+  "body": "# 세라젬 하도급 기술자료 유용 사건\n\n## 해설\n\n## 메모"
+ },
+ {
   "id": "2026-chicken-franchise-cartel",
   "title": "치킨 프랜차이즈 3사 가격담합 의혹 현장조사",
   "topics": [

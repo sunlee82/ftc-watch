@@ -3,12 +3,13 @@
 > 공정거래위원회 사건·정책 추적. 공정위 공개 자료와 언론 보도를 사건 단위로 구조화. 각 사건 페이지 첫 문단이 핵심 사실 요약이며 출처 등급(공정위 공식/법원/정부·국회/언론 보도)을 구분해 표시.
 
 ## 핵심 페이지
-- [사건 목록](https://sunlee82.github.io/ftc-watch/): 33건
+- [사건 목록](https://sunlee82.github.io/ftc-watch/): 34건
 - [말한 것 vs 한 것](https://sunlee82.github.io/ftc-watch/agenda.html): 업무계획 과제 18건의 집행 현황
 - [기업집단별](https://sunlee82.github.io/ftc-watch/groups.html)
 - [분야별](https://sunlee82.github.io/ftc-watch/topics.html)
 
 ## 사건
+- [세라젬 하도급 기술자료 유용 사건](https://sunlee82.github.io/ftc-watch/cases/2026-ceragem-tech-misappropriation-subcontract.html): 공정위는 2026년 7월 세라젬에 하도급법 위반으로 시정명령과 과징금 4억 3,200만원을 부과함. 중소벤처기업부는 2026년 12월 15일 제36차 의무고발요청 심의위원회에서 협력사 기술자료를 중국 계열사에 유출했
 - [우아한형제들·쿠팡 배달앱 최혜대우 요구 등 시장지배적지위 남용 사건](https://sunlee82.github.io/ftc-watch/cases/2026-baemin-coupang-mfn-abuse.html): 공정위가 우아한형제들(배달의민족)과 쿠팡(쿠팡이츠)의 최혜대우(MFN) 요구, 배민의 자체배달 전환 강제·배달예상시간 기만광고에 대해 시정명령과 과징금(배민 3,311억 원, 쿠팡 3,008억 원, 잠정)을 부과하기
 - [현대건설·GS건설 등 대형 건설사 9곳 재건축·재개발 입찰담합·리베이트 의혹 사건](https://sunlee82.github.io/ftc-watch/cases/2026-redevelopment-bid-rebate-cartel.html): 공정위 중점조사기획단이 2026년 12월 14일 현대건설·현대엔지니어링·GS건설·대우건설·롯데건설·DL이앤씨·포스코이앤씨·아이파크현대산업개발·코오롱글로벌 9개 건설사 본사에 조사관을 보내 수도권 재건축·재개발 입찰 
 - [6개 증권사 퇴직연금 수익률 담합 혐의 사건](https://sunlee82.github.io/ftc-watch/cases/2026-retirement-pension-return-cartel.html): 공정위가 퇴직연금 수익률 담합 혐의로 한국투자증권·미래에셋증권·NH투자증권·삼성증권·KB증권·신한투자증권 등 6개 증권사를 현장조사했다고 보도됨.
