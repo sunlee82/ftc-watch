@@ -9,11 +9,11 @@
 - [분야별](https://sunlee82.github.io/ftc-watch/topics.html)
 
 ## 사건
+- [현대건설·GS건설 등 대형 건설사 9곳 재건축·재개발 입찰담합·리베이트 의혹 사건](https://sunlee82.github.io/ftc-watch/cases/2026-redevelopment-bid-rebate-cartel.html): 공정위 중점조사기획단이 2026년 12월 14일 현대건설·현대엔지니어링·GS건설·대우건설·롯데건설·DL이앤씨·포스코이앤씨·아이파크현대산업개발·코오롱글로벌 9개 건설사 본사에 조사관을 보내 수도권 재건축·재개발 입찰 
 - [6개 증권사 퇴직연금 수익률 담합 혐의 사건](https://sunlee82.github.io/ftc-watch/cases/2026-retirement-pension-return-cartel.html): 공정위가 퇴직연금 수익률 담합 혐의로 한국투자증권·미래에셋증권·NH투자증권·삼성증권·KB증권·신한투자증권 등 6개 증권사를 현장조사했다고 보도됨.
 - [15개 국고채전문딜러 국고채 입찰담합·정보교환 사건](https://sunlee82.github.io/ftc-watch/cases/2026-treasury-pd-bid-cartel.html): 공정위가 2020년 1월~2023년 6월 국고채 입찰에서 투찰금리·물량을 합의하거나 정보를 교환한 15개 국고채전문딜러(증권 10·은행 5)에 시정명령과 과징금 총 1조 6,265억 7,500만 원을 부과하고 7개사
 - [세라젬 하도급 기술자료 유용 사건](https://sunlee82.github.io/ftc-watch/cases/2026-ceragem-tech-misappropriation-subcontract.html): 공정위는 2026년 7월 세라젬에 하도급법 위반으로 시정명령과 과징금 4억 3,200만원을 부과함. 중소벤처기업부는 2026년 12월 15일 제36차 의무고발요청 심의위원회에서 협력사 기술자료를 중국 계열사에 유출했
 - [우아한형제들·쿠팡 배달앱 최혜대우 요구 등 시장지배적지위 남용 사건](https://sunlee82.github.io/ftc-watch/cases/2026-baemin-coupang-mfn-abuse.html): 공정위가 우아한형제들(배달의민족)과 쿠팡(쿠팡이츠)의 최혜대우(MFN) 요구, 배민의 자체배달 전환 강제·배달예상시간 기만광고에 대해 시정명령과 과징금(배민 3,311억 원, 쿠팡 3,008억 원, 잠정)을 부과하기
-- [현대건설·GS건설 등 대형 건설사 9곳 재건축·재개발 입찰담합·리베이트 의혹 사건](https://sunlee82.github.io/ftc-watch/cases/2026-redevelopment-bid-rebate-cartel.html): 공정위 중점조사기획단이 2026년 12월 14일 현대건설·현대엔지니어링·GS건설·대우건설·롯데건설·DL이앤씨·포스코이앤씨·아이파크현대산업개발·코오롱글로벌 9개 건설사 본사에 조사관을 보내 수도권 재건축·재개발 입찰 
 - [네이버-두나무 기업결합 심사](https://sunlee82.github.io/ftc-watch/cases/2026-naver-dunamu-merger.html): 네이버와 두나무(업비트 운영사)의 기업결합에 대해 공정위가 심사 중이며, 고난도 심사로 연내 심의를 목표로 속도를 내고 있다고 2026년 9월 보도됨. 업무보고(2026.10)에서 디지털 기업결합 심층 심사 대상으로
 - [한화 공정위 현장조사 자료제출명령 취소소송](https://sunlee82.github.io/ftc-watch/cases/2026-hanwha-data-order-suit.html): 2026년 7월 한화 상표권 사용료 부당지원 현장조사 중 공정위가 실무자 휴대전화의 외부 회계사와의 문자를 확인한 뒤 USB 제출을 명령. 한화와 직원이 8월 자료제출명령 취소소송·집행정지 신청, 서울고법 행정7부가
 - [SK에너지·HD현대오일뱅크 석유제품 가격담합 사건](https://sunlee82.github.io/ftc-watch/cases/2026-refinery-price-cartel.html): 공정위 사무처가 SK에너지와 HD현대오일뱅크의 휘발유·경유·등유 가격담합 혐의에 대해 심사보고서를 송부하고 심의 절차를 개시함(공정위 2026년 10월 7일 보도참고). 관련 매출액이 44조원대로 보도됨. 10월 1
