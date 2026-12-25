@@ -9,8 +9,8 @@
 - [분야별](https://sunlee82.github.io/ftc-watch/topics.html)
 
 ## 사건
-- [쿠팡 조사방해(현장조사 거부) 사건](https://sunlee82.github.io/ftc-watch/cases/2026-coupang-obstruction.html): 공정위 사무처가 쿠팡의 현장조사 방해를 이유로 과태료 부과 심사보고서를 송부했다고 2026년 10월 1일 보도됨. 쿠팡은 공정위 현장조사에 대해 법적 대응(소송)으로 맞서고 있으며, 10월 13일 국정감사에서 위원장
 - [GC녹십자 HPV백신 입찰담합 과징금 재판소원 사건](https://sunlee82.github.io/ftc-watch/cases/2026-gc-vaccine-bid-rigging-constitutional.html): 공정위가 GC녹십자의 2017~2019년 HPV 백신 가다실 구매입찰 3건 담합을 이유로 시정명령과 과징금 20억3500만원을 부과함. GC녹십자는 형사재판에서 무죄가 확정되었으나 과징금 취소소송에서는 패소하였고 대
+- [쿠팡 조사방해(현장조사 거부) 사건](https://sunlee82.github.io/ftc-watch/cases/2026-coupang-obstruction.html): 공정위 사무처가 쿠팡의 현장조사 방해를 이유로 과태료 부과 심사보고서를 송부했다고 2026년 10월 1일 보도됨. 쿠팡은 공정위 현장조사에 대해 법적 대응(소송)으로 맞서고 있으며, 10월 13일 국정감사에서 위원장
 - [현대건설·GS건설 등 대형 건설사 9곳 재건축·재개발 입찰담합·리베이트 의혹 사건](https://sunlee82.github.io/ftc-watch/cases/2026-redevelopment-bid-rebate-cartel.html): 공정위 중점조사기획단이 2026년 12월 14일 현대건설·현대엔지니어링·GS건설·대우건설·롯데건설·DL이앤씨·포스코이앤씨·아이파크현대산업개발·코오롱글로벌 9개 건설사 본사에 조사관을 보내 수도권 재건축·재개발 입찰 
 - [6개 증권사 퇴직연금 수익률 담합 혐의 사건](https://sunlee82.github.io/ftc-watch/cases/2026-retirement-pension-return-cartel.html): 공정위가 퇴직연금 수익률 담합 혐의로 한국투자증권·미래에셋증권·NH투자증권·삼성증권·KB증권·신한투자증권 등 6개 증권사를 현장조사했다고 보도됨.
 - [15개 국고채전문딜러 국고채 입찰담합·정보교환 사건](https://sunlee82.github.io/ftc-watch/cases/2026-treasury-pd-bid-cartel.html): 공정위가 2020년 1월~2023년 6월 국고채 입찰에서 투찰금리·물량을 합의하거나 정보를 교환한 15개 국고채전문딜러(증권 10·은행 5)에 시정명령과 과징금 총 1조 6,265억 7,500만 원을 부과하고 7개사
