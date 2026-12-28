@@ -662,6 +662,36 @@
   "body": "# 정식품 대리점 물량 밀어내기 의혹 사건\n\n## 해설\n\n## 메모"
  },
  {
+  "id": "2026-kh-group-bid-rigging-constitutional",
+  "title": "KH그룹 6개사 입찰담합 과징금 재판소원 사건",
+  "topics": [
+   "cartel",
+   "procedure"
+  ],
+  "visibility": "public",
+  "sources": [],
+  "tags": [],
+  "orgs": [
+   "kh-group"
+  ],
+  "groups": [],
+  "stage": "litigation",
+  "office": "본부",
+  "unit": null,
+  "statutes": [],
+  "case_no": null,
+  "decision_no": null,
+  "fine_krw": null,
+  "sanctions": [],
+  "agenda": [],
+  "related": [],
+  "summary": "KH필룩스·KH전자·KH건설·IHQ·KH강원개발·KH농어촌산업 6개사는 2024년 4월 부과된 과징금 510억 400만원·시정명령에 대한 상고가 2026년 12월 3일 대법원에서 심리불속행 기각되어 확정됨. KH그룹이 헌법재판소에 재판소원(확정판결 취소 청구)을 낸 사실이 12월 27일 보도됨. 공정위는 2021년 5차 입찰에서 KH강원개발이 계열사 들러리로 낙찰된 것으로 보았다고 보도됨.",
+  "next_expected": null,
+  "created": "2026-12-28",
+  "updated": "2026-12-28",
+  "body": "# KH그룹 6개사 입찰담합 과징금 재판소원 사건\n\n## 해설\n\n## 메모"
+ },
+ {
   "id": "2026-kolon-techvision-rockbolt-ad",
   "title": "코오롱테크비전·이알텍 터널 록볼트 절감 수치 거짓광고 사건",
   "topics": [
@@ -1076,6 +1106,39 @@
   "created": "2026-10-14",
   "updated": "2026-10-14",
   "body": "# 용인·울산·영천 교복대리점 10곳 입찰담합 사건\n\n## 해설\n\n## 메모"
+ },
+ {
+  "id": "2026-sugar-cartel-fine-suspension",
+  "title": "삼양사·대한제당 등 제당 3사 설탕 담합 과징금 집행정지 사건",
+  "topics": [
+   "cartel",
+   "procedure"
+  ],
+  "visibility": "public",
+  "sources": [],
+  "tags": [],
+  "orgs": [
+   "samyang-corp",
+   "daehan-sugar"
+  ],
+  "groups": [],
+  "stage": "litigation",
+  "office": "본부",
+  "unit": null,
+  "statutes": [
+   "공정거래법 제40조 제1항"
+  ],
+  "case_no": null,
+  "decision_no": null,
+  "fine_krw": null,
+  "sanctions": [],
+  "agenda": [],
+  "related": [],
+  "summary": "제당 3사의 설탕 담합에 대해 공정위가 부과한 과징금은 총 4,083억원(관련매출 3조 2,884억원, 협조 감경 20%)이며 3사 모두 행정소송 중이라고 보도됨. 삼양사 1,302억 5,100만원(자기자본 6.69%)·대한제당 1,273억 7,800만원(22.78%)의 납부명령은 6월 30일 12월 31일까지 집행정지 결정이 났고, 12월 24일 3개월 연장 결정문이 송달되어 삼양사가 12월 28일 2027년 3월 31일까지 연장을 정정 공시했다고 보도됨.",
+  "next_expected": null,
+  "created": "2026-12-28",
+  "updated": "2026-12-28",
+  "body": "# 삼양사·대한제당 등 제당 3사 설탕 담합 과징금 집행정지 사건\n\n## 해설\n\n## 메모"
  },
  {
   "id": "2026-treasury-pd-bid-cartel",

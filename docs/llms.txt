@@ -3,12 +3,14 @@
 > 공정거래위원회 사건·정책 추적. 공정위 공개 자료와 언론 보도를 사건 단위로 구조화. 각 사건 페이지 첫 문단이 핵심 사실 요약이며 출처 등급(공정위 공식/법원/정부·국회/언론 보도)을 구분해 표시.
 
 ## 핵심 페이지
-- [사건 목록](https://sunlee82.github.io/ftc-watch/): 35건
+- [사건 목록](https://sunlee82.github.io/ftc-watch/): 37건
 - [말한 것 vs 한 것](https://sunlee82.github.io/ftc-watch/agenda.html): 업무계획 과제 18건의 집행 현황
 - [기업집단별](https://sunlee82.github.io/ftc-watch/groups.html)
 - [분야별](https://sunlee82.github.io/ftc-watch/topics.html)
 
 ## 사건
+- [KH그룹 6개사 입찰담합 과징금 재판소원 사건](https://sunlee82.github.io/ftc-watch/cases/2026-kh-group-bid-rigging-constitutional.html): KH필룩스·KH전자·KH건설·IHQ·KH강원개발·KH농어촌산업 6개사는 2024년 4월 부과된 과징금 510억 400만원·시정명령에 대한 상고가 2026년 12월 3일 대법원에서 심리불속행 기각되어 확정됨. KH그룹
+- [삼양사·대한제당 등 제당 3사 설탕 담합 과징금 집행정지 사건](https://sunlee82.github.io/ftc-watch/cases/2026-sugar-cartel-fine-suspension.html): 제당 3사의 설탕 담합에 대해 공정위가 부과한 과징금은 총 4,083억원(관련매출 3조 2,884억원, 협조 감경 20%)이며 3사 모두 행정소송 중이라고 보도됨. 삼양사 1,302억 5,100만원(자기자본 6.69
 - [GC녹십자 HPV백신 입찰담합 과징금 재판소원 사건](https://sunlee82.github.io/ftc-watch/cases/2026-gc-vaccine-bid-rigging-constitutional.html): 공정위가 GC녹십자의 2017~2019년 HPV 백신 가다실 구매입찰 3건 담합을 이유로 시정명령과 과징금 20억3500만원을 부과함. GC녹십자는 형사재판에서 무죄가 확정되었으나 과징금 취소소송에서는 패소하였고 대
 - [쿠팡 조사방해(현장조사 거부) 사건](https://sunlee82.github.io/ftc-watch/cases/2026-coupang-obstruction.html): 공정위 사무처가 쿠팡의 현장조사 방해를 이유로 과태료 부과 심사보고서를 송부했다고 2026년 10월 1일 보도됨. 쿠팡은 공정위 현장조사에 대해 법적 대응(소송)으로 맞서고 있으며, 10월 13일 국정감사에서 위원장
 - [현대건설·GS건설 등 대형 건설사 9곳 재건축·재개발 입찰담합·리베이트 의혹 사건](https://sunlee82.github.io/ftc-watch/cases/2026-redevelopment-bid-rebate-cartel.html): 공정위 중점조사기획단이 2026년 12월 14일 현대건설·현대엔지니어링·GS건설·대우건설·롯데건설·DL이앤씨·포스코이앤씨·아이파크현대산업개발·코오롱글로벌 9개 건설사 본사에 조사관을 보내 수도권 재건축·재개발 입찰 
