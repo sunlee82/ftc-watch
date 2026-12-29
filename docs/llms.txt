@@ -9,6 +9,7 @@
 - [분야별](https://sunlee82.github.io/ftc-watch/topics.html)
 
 ## 사건
+- [네이버-두나무 기업결합 심사](https://sunlee82.github.io/ftc-watch/cases/2026-naver-dunamu-merger.html): 네이버와 두나무(업비트 운영사)의 기업결합에 대해 공정위가 심사 중이며, 고난도 심사로 연내 심의를 목표로 속도를 내고 있다고 2026년 9월 보도됨. 업무보고(2026.10)에서 디지털 기업결합 심층 심사 대상으로
 - [KH그룹 6개사 입찰담합 과징금 재판소원 사건](https://sunlee82.github.io/ftc-watch/cases/2026-kh-group-bid-rigging-constitutional.html): KH필룩스·KH전자·KH건설·IHQ·KH강원개발·KH농어촌산업 6개사는 2024년 4월 부과된 과징금 510억 400만원·시정명령에 대한 상고가 2026년 12월 3일 대법원에서 심리불속행 기각되어 확정됨. KH그룹
 - [삼양사·대한제당 등 제당 3사 설탕 담합 과징금 집행정지 사건](https://sunlee82.github.io/ftc-watch/cases/2026-sugar-cartel-fine-suspension.html): 제당 3사의 설탕 담합에 대해 공정위가 부과한 과징금은 총 4,083억원(관련매출 3조 2,884억원, 협조 감경 20%)이며 3사 모두 행정소송 중이라고 보도됨. 삼양사 1,302억 5,100만원(자기자본 6.69
 - [GC녹십자 HPV백신 입찰담합 과징금 재판소원 사건](https://sunlee82.github.io/ftc-watch/cases/2026-gc-vaccine-bid-rigging-constitutional.html): 공정위가 GC녹십자의 2017~2019년 HPV 백신 가다실 구매입찰 3건 담합을 이유로 시정명령과 과징금 20억3500만원을 부과함. GC녹십자는 형사재판에서 무죄가 확정되었으나 과징금 취소소송에서는 패소하였고 대
@@ -18,7 +19,6 @@
 - [15개 국고채전문딜러 국고채 입찰담합·정보교환 사건](https://sunlee82.github.io/ftc-watch/cases/2026-treasury-pd-bid-cartel.html): 공정위가 2020년 1월~2023년 6월 국고채 입찰에서 투찰금리·물량을 합의하거나 정보를 교환한 15개 국고채전문딜러(증권 10·은행 5)에 시정명령과 과징금 총 1조 6,265억 7,500만 원을 부과하고 7개사
 - [세라젬 하도급 기술자료 유용 사건](https://sunlee82.github.io/ftc-watch/cases/2026-ceragem-tech-misappropriation-subcontract.html): 공정위는 2026년 7월 세라젬에 하도급법 위반으로 시정명령과 과징금 4억 3,200만원을 부과함. 중소벤처기업부는 2026년 12월 15일 제36차 의무고발요청 심의위원회에서 협력사 기술자료를 중국 계열사에 유출했
 - [우아한형제들·쿠팡 배달앱 최혜대우 요구 등 시장지배적지위 남용 사건](https://sunlee82.github.io/ftc-watch/cases/2026-baemin-coupang-mfn-abuse.html): 공정위가 우아한형제들(배달의민족)과 쿠팡(쿠팡이츠)의 최혜대우(MFN) 요구, 배민의 자체배달 전환 강제·배달예상시간 기만광고에 대해 시정명령과 과징금(배민 3,311억 원, 쿠팡 3,008억 원, 잠정)을 부과하기
-- [네이버-두나무 기업결합 심사](https://sunlee82.github.io/ftc-watch/cases/2026-naver-dunamu-merger.html): 네이버와 두나무(업비트 운영사)의 기업결합에 대해 공정위가 심사 중이며, 고난도 심사로 연내 심의를 목표로 속도를 내고 있다고 2026년 9월 보도됨. 업무보고(2026.10)에서 디지털 기업결합 심층 심사 대상으로
 - [한화 공정위 현장조사 자료제출명령 취소소송](https://sunlee82.github.io/ftc-watch/cases/2026-hanwha-data-order-suit.html): 2026년 7월 한화 상표권 사용료 부당지원 현장조사 중 공정위가 실무자 휴대전화의 외부 회계사와의 문자를 확인한 뒤 USB 제출을 명령. 한화와 직원이 8월 자료제출명령 취소소송·집행정지 신청, 서울고법 행정7부가
 - [SK에너지·HD현대오일뱅크 석유제품 가격담합 사건](https://sunlee82.github.io/ftc-watch/cases/2026-refinery-price-cartel.html): 공정위 사무처가 SK에너지와 HD현대오일뱅크의 휘발유·경유·등유 가격담합 혐의에 대해 심사보고서를 송부하고 심의 절차를 개시함(공정위 2026년 10월 7일 보도참고). 관련 매출액이 44조원대로 보도됨. 10월 1
 - [애플 아이폰16 애플 인텔리전스 기만광고 사건](https://sunlee82.github.io/ftc-watch/cases/2026-apple-intelligence-advertising.html): 공정위 사무처가 애플 인코퍼레이티드와 애플코리아에 대한 표시광고법 위반 혐의 심사보고서를 2026년 11월 24일 위원회에 제출하고 피심인들에게 송부함(공정위 2026년 11월 26일 보도자료). 심사관은 아이폰16
